@@ -110,11 +110,10 @@ function playInModal(src, poster) {
   modalVid.appendChild(v);
   v.play().catch(() => {});
 }
-function fillModal(t, d, c, k, y) {
+function fillModal(t, d, c, y) {
   document.getElementById('mT').textContent = t || '—';
   document.getElementById('mD').textContent = d || '—';
   document.getElementById('mC').textContent = c || '—';
-  document.getElementById('mK').textContent = k || '—';
   document.getElementById('mY').textContent = y || '—';
 }
 function showModal() {
@@ -126,7 +125,7 @@ function showModal() {
   const cb = modalEl.querySelector('.modal-close'); if (cb) cb.focus();
 }
 function openModal(el) {
-  fillModal(el.dataset.title, el.dataset.desc, el.dataset.client, el.dataset.cam, el.dataset.year);
+  fillModal(el.dataset.title, el.dataset.desc, el.dataset.client, el.dataset.year);
   if (el.dataset.video) playInModal(el.dataset.video, el.dataset.poster);
   else { modalVid.innerHTML = modalVidDefault; document.getElementById('modalVidLabel').textContent = el.dataset.title; }
   showModal();
@@ -156,7 +155,7 @@ document.getElementById('modalClose').addEventListener('click', closeModal);
 document.getElementById('modalScrim').addEventListener('click', closeModal);
 /* ── SHOWREEL ─── */
 function openShowreel() {
-  fillModal(tr('showreel_title','Showreel 2026'), tr('showreel_desc',''), tr('showreel_client','A.D.Films24'), tr('showreel_camera','Sony FX3'), tr('showreel_year','2026'));
+  fillModal(tr('showreel_title','Showreel 2026'), tr('showreel_desc',''), tr('showreel_client','A.D.Films24'), tr('showreel_year','2026'));
   playInModal(tr('showreel_src', 'https://media.adfilms24.ch/assets/video/showreel.mp4'), tr('showreel_poster', '/assets/video/showreel-poster.webp'));
   showModal();
 }
