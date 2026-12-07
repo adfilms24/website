@@ -1,6 +1,6 @@
 {
   "meta_desc": "Video production from Zurich: brand films, social media content, food, event and brand videos. Shot cinematic, delivered reliably.",
-  "title": "A.D.Films24 — Video Production in Zurich",
+  "title": "A.D.Films24 — Video Production & Videographer in Zurich",
   "og_desc": "Video production from Zurich — brand films, social media content, event and brand videos. Reliable and transparent.",
   "ld_desc": "Video production from Zurich: brand films, social media content, event and brand videos.",
   "ld_area": "Switzerland",
@@ -288,6 +288,9 @@
   "lp_cta_h": "Planning a project?",
   "lp_faq": "Frequently asked questions",
   "wa_cta": "Ask on WhatsApp",
+  "book_cta": "Book an intro call",
+  "lbl_booking": "Intro call",
+  "booking_val": "Book a slot online",
   "wa_text": "Hi A.D.Films24, I'm interested in: {x}. Could we have a quick chat?",
   "lp_reply": "We usually reply within 24 hours.",
   "lp_promise": "Before the shoot we settle what the video needs to achieve. Then we deliver exactly that.",
