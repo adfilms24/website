@@ -311,17 +311,15 @@ def breadcrumb_ld(l, items):
         "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": DOMAIN + u} for i, (n, u) in enumerate(items)]}) + '</script>'
 
 WA_NUMBER = "41767649300"
-BOOKING_URL = "https://calendly.com/abdi-dhiblawe1/erstgesprach-videoprojekt"
 def contact_href(l, sv=None):
     """Link zum Formular. Mit ?typ=N ist die Projektart schon gewählt und das Formular startet bei Schritt 2."""
     return home_url(l) + (f'?typ={sv["form_type"]}' if sv and "form_type" in sv else "") + "#contact"
 def cta_buttons(l, t, sv=None):
-    """Anfrage-Button + WhatsApp mit vorausgefülltem Text (Leistung im Text, damit klar ist, worum es geht) + Erstgespräch über Calendly."""
+    """Anfrage-Button + WhatsApp mit vorausgefülltem Text (Leistung im Text, damit klar ist, worum es geht)."""
     topic = sv["nav"][l] if sv else t["pj_cta"]
     wa = f'https://wa.me/{WA_NUMBER}?text=' + quote(t["wa_text"].replace("{x}", topic))
     return (f'<a href="{contact_href(l, sv)}" class="cta-primary">{ARROW} {t["pj_cta"]}</a>'
-            f'<a href="{wa}" class="cta-ghost cta-wa" target="_blank" rel="noopener">{t["wa_cta"]}</a>'
-            f'<a href="{BOOKING_URL}" class="cta-ghost cta-book" target="_blank" rel="noopener">{t["book_cta"]}</a>')
+            f'<a href="{wa}" class="cta-ghost cta-wa" target="_blank" rel="noopener">{t["wa_cta"]}</a>')
 def faq_ld(pairs):
     return '<script type="application/ld+json">' + esc_json({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in pairs]}) + '</script>'
