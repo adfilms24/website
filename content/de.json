@@ -46,10 +46,9 @@
   "about_tag": "A.D.Films24 Studio · Zürich",
   "about_meta": "Über uns",
   "about_h2": "DEIN VIDEO,<br><span class=\"serif\">ohne Umwege</span>",
-  "about_p1": "Wir sind <strong>A.D.Films24 Studio</strong>, ein Videostudio für <strong>Videoproduktion in Zürich</strong>. Als Videografen in Zürich drehen wir Imagefilme, Social-Media-Content, Events und Kampagnen. Gedreht wird mit der Sony FX3, das Color Grading entsteht bei uns in DaVinci Resolve.",
+  "about_p1": "Wir sind <strong>A.D.Films24 Studio</strong>, ein Videostudio für <strong>Videoproduktion in Zürich</strong>. Als Videografen in Zürich drehen wir Imagefilme, Social-Media-Content, Events und Kampagnen. Schnitt und Color Grading machen wir selbst.",
   "about_p2": "Vor dem Dreh klären wir, was das Video leisten soll, und liefern danach genau das. Ehrlich, transparent und mit einem klaren Ablauf.",
   "about_p3": "Transparent von Anfang an: ein klarer Ablauf, ein klarer Preis und eine ehrliche Einschätzung, auch wenn etwas nicht passt.",
-  "gear_head": "Equipment",
   "services_meta": "Leistungen",
   "services_h2": "WAS WIR FÜR<br><span class=\"accent\">DICH TUN.</span>",
   "services_desc": "Von der ersten Idee bis zum fertigen Video — alles aus einer Hand. Klar abgemacht, zuverlässig geliefert.",
@@ -84,7 +83,6 @@
   "close_aria": "Schliessen",
   "modal_ph": "Video Placeholder",
   "modal_client": "Kunde",
-  "modal_camera": "Kamera",
   "modal_year": "Jahr",
   "ticker": [
     "Imagefilm",
@@ -112,50 +110,6 @@
     [
       "ZÜRICH &",
       "INTERNATIONAL"
-    ]
-  ],
-  "gear": [
-    [
-      "Sony FX3",
-      "Cinema-Kamera",
-      "Kinolook und echte Farben, die euer Bild hochwertig wirken lassen."
-    ],
-    [
-      "Gimbal DJI Ronin RS5",
-      "Stabilisierung",
-      "Ruhige, dynamische Kamerafahrten wie im Kino – selbst bei schnellen Bewegungen vor Ort."
-    ],
-    [
-      "Sony 24-70mm GM II",
-      "Objektiv",
-      "Gestochen scharfe Details und stimmungsvolle Unschärfe für einen erstklassigen Premium-Look."
-    ],
-    [
-      "Drohne (A1/A3 CH-lizenziert)",
-      "Luftaufnahmen",
-      "Spektakuläre Luftaufnahmen für Weite, Perspektive und eindrucksvolle Eröffnungsszenen."
-    ],
-    [
-      "Atomos Ninja V",
-      "Live-Monitoring",
-      "Volle Kontrolle am Set: Du siehst das Bild direkt vor Ort auf dem Monitor."
-    ],
-    [
-      "DaVinci Resolve Studio",
-      "Color Grading",
-      "Professionelles Color Grading nach Industrie-Standards für konsistente Farben auf jedem Bildschirm."
-    ],
-    [
-      "Mikrofon",
-      "Audio"
-    ],
-    [
-      "Aperture Light & Dome",
-      "Lichtsystem"
-    ],
-    [
-      "MacBook Pro / Adobe Premiere Pro",
-      "Schnitt"
     ]
   ],
   "services": [
@@ -233,7 +187,6 @@
   "showreel_title": "Showreel 2026",
   "showreel_desc": "Ein Auszug aus unserer Arbeit: Gastro, Barbershops, Retail, Fitness, Events und Zürich – gefilmt in 4K, mit eigenem Grading.",
   "showreel_client": "A.D.Films24",
-  "showreel_camera": "Sony FX3",
   "showreel_year": "2026",
   "form_wait": "Bitte warte noch {s} Sekunden, bevor du erneut sendest.",
   "form_sending": "… Wird gesendet",
@@ -245,7 +198,6 @@
   "pj_client": "Kunde",
   "pj_category": "Kategorie",
   "pj_year": "Jahr",
-  "pj_camera": "Kamera",
   "pj_soon": "Video folgt in Kürze.",
   "pj_draft": "Entwurf — diese Seite ist noch nicht veröffentlicht.",
   "pj_cta_h": "Ähnliches Projekt im Sinn?",
@@ -513,9 +465,7 @@
     "Food- und Restaurant-Video",
     "Event-Video",
     "Social-Media-Content",
-    "Sony FX3",
-    "S-Log3",
-    "DaVinci Resolve Color Grading"
+    "Color Grading"
   ],
   "problems_meta": "Wofür Firmen uns holen",
   "problems_h2": "Drei Probleme, die Video löst",
