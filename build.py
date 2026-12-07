@@ -221,12 +221,12 @@ def business_ld(l, t):
            "logo": DOMAIN + "/icon-512.png", "image": DOMAIN + "/og-image.png",
            "address": {"@type": "PostalAddress", "addressLocality": "Zürich", "addressCountry": "CH"},
            "areaServed": [{"@type": "City", "name": "Zürich"}, {"@type": "Country", "name": "Schweiz"}],
-           "founder": {"@type": "Person", "@id": DOMAIN + "/#abdi", "name": "Abdi Dhiblawe", "jobTitle": t["about_tag"].split("·")[-1].strip(),
+           "founder": {"@type": "Person", "@id": DOMAIN + "/#abdi", "name": "Abdi Dhiblawe", "jobTitle": t["ld_jobtitle"],
                        "worksFor": {"@id": DOMAIN + "/#business"}, "knowsAbout": t["ld_knows"]},
            "knowsAbout": t["ld_knows"],
            "subjectOf": [{"@id": video_id(l, p)} for p in PROJECTS if p["slug"] in SHOWCASE and p.get("published") and has_video(p)],
            "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": re.sub("&amp;", "&", sv["h1"][l]), "url": DOMAIN + service_url(l, sv)}} for sv in SERVICES],
-           "sameAs": ["https://instagram.com/a.d.films24", "https://www.youtube.com/@adfilms24", t["google_url"]]}
+           "sameAs": ["https://instagram.com/a.d.films24", "https://www.threads.com/@a.d.films24", "https://www.youtube.com/@adfilms24", t["google_url"]]}
     site = {"@context": "https://schema.org", "@type": "WebSite", "@id": DOMAIN + "/#website", "name": "A.D.Films24",
             "url": DOMAIN + "/", "inLanguage": ["de-CH", "en"], "publisher": {"@id": DOMAIN + "/#business"}}
     faq = {"@context": "https://schema.org", "@type": "FAQPage",
