@@ -1,6 +1,6 @@
 {
   "meta_desc": "Videoproduktion aus Zürich: Imagefilme, Social-Media-Content, Food-, Event- und Brand-Videos. Cinematic gedreht, zuverlässig geliefert.",
-  "title": "A.D.Films24 — Videoproduktion in Zürich",
+  "title": "A.D.Films24 — Videoproduktion & Videograf in Zürich",
   "og_desc": "Videoproduktion aus Zürich — Imagefilme, Social-Media-Content, Event- und Brand-Videos. Zuverlässig und transparent.",
   "ld_desc": "Videoproduktion aus Zürich: Imagefilme, Social-Media-Content, Event- und Brand-Videos.",
   "loader_label": "Loading",
@@ -288,6 +288,8 @@
   "lp_cta_h": "Projekt besprechen?",
   "lp_faq": "Häufige Fragen",
   "wa_cta": "Per WhatsApp fragen",
+  "lbl_booking": "Erstgespräch",
+  "booking_val": "Termin direkt online buchen",
   "wa_text": "Hallo A.D.Films24, ich interessiere mich für: {x}. Können wir kurz sprechen?",
   "lp_reply": "Antwort in der Regel innerhalb von 24 Stunden.",
   "lp_promise": "Vor dem Dreh klären wir, was das Video leisten soll. Danach liefern wir genau das.",
