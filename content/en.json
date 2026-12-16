@@ -52,54 +52,9 @@
   "about_tag": "A.D.Films24 Studio · Zurich",
   "about_meta": "About us",
   "about_h2": "YOUR VIDEO,<br><span class=\"serif\">no detours</span>",
-  "about_p1": "We are <strong>A.D.Films24 Studio</strong>, a studio for <strong>video production in Zurich</strong>. As videographers in Zurich, we shoot brand films, social media content, events and campaigns. We film on the Sony FX3 and colour grade in-house in DaVinci Resolve.",
+  "about_p1": "We are <strong>A.D.Films24 Studio</strong>, a studio for <strong>video production in Zurich</strong>. As videographers in Zurich, we shoot brand films, social media content, events and campaigns. Editing and colour grading are done in-house.",
   "about_p2": "Before the shoot we settle what the video needs to achieve, and then we deliver exactly that. Honest, transparent and with a clear process.",
   "about_p3": "Transparent from the start: a clear process, a clear price and an honest assessment, even when something doesn't fit.",
-  "gear_head": "Equipment",
-  "gear": [
-    [
-      "Sony FX3",
-      "Cinema camera",
-      "Cinema look and true colours that make your footage look premium."
-    ],
-    [
-      "Gimbal DJI Ronin RS5",
-      "Stabilisation",
-      "Smooth, dynamic camera moves like in the cinema – even with fast action on location."
-    ],
-    [
-      "Sony 24-70mm GM II",
-      "Lens",
-      "Crisp detail and atmospheric background blur for a first-class premium look."
-    ],
-    [
-      "Drone (A1/A3 licensed CH)",
-      "Aerial footage",
-      "Spectacular aerial shots for scale, perspective and striking opening scenes."
-    ],
-    [
-      "Atomos Ninja V",
-      "Live monitoring",
-      "Full control on set: you see the image right there on the monitor."
-    ],
-    [
-      "DaVinci Resolve Studio",
-      "Color grading",
-      "Professional colour grading to industry standards for consistent colours on every screen."
-    ],
-    [
-      "Microphone",
-      "Audio"
-    ],
-    [
-      "Aperture Light & Dome",
-      "Lighting"
-    ],
-    [
-      "MacBook Pro / Adobe Premiere Pro",
-      "Editing"
-    ]
-  ],
   "services_meta": "Services",
   "services_h2": "WHAT WE DO<br><span class=\"accent\">FOR YOU.</span>",
   "services_desc": "From the first idea to the finished video — everything from a single source. Clearly agreed, reliably delivered.",
@@ -202,7 +157,6 @@
   "close_aria": "Close",
   "modal_ph": "Video placeholder",
   "modal_client": "Client",
-  "modal_camera": "Camera",
   "modal_year": "Year",
   "ticker": [
     "Brand film",
@@ -235,7 +189,6 @@
   "showreel_title": "Showreel 2026",
   "showreel_desc": "A selection of our work: restaurants, barbershops, retail, fitness, events and Zurich – shot in 4K, with our own grading.",
   "showreel_client": "A.D.Films24",
-  "showreel_camera": "Sony FX3",
   "showreel_year": "2026",
   "form_wait": "Please wait {s} more seconds before sending again.",
   "form_sending": "… Sending",
@@ -247,7 +200,6 @@
   "pj_client": "Client",
   "pj_category": "Category",
   "pj_year": "Year",
-  "pj_camera": "Camera",
   "pj_soon": "Video coming soon.",
   "pj_draft": "Draft — this page is not published yet.",
   "pj_cta_h": "A similar project in mind?",
@@ -512,9 +464,7 @@
     "Food and restaurant video",
     "Event video",
     "Social media content",
-    "Sony FX3",
-    "S-Log3",
-    "DaVinci Resolve colour grading"
+    "Colour grading"
   ],
   "problems_meta": "Why companies hire us",
   "problems_h2": "Three problems video solves",

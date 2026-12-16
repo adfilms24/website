@@ -115,9 +115,6 @@ def ticker(t):
 def marquee(t):
     row = "\n".join(f'    <span class="dm-item">{a} <span class="o">{b}</span></span>' for a, b in t["marquee"])
     return f'<div class="divider-marquee" aria-hidden="true">\n{row}\n{row}\n  </div>'
-def gear(t):
-    # Optional dritter Eintrag: Nutzen in einem Satz (was der Kunde davon hat)
-    return "\n".join(f'            <div class="gear-row"><span class="gear-name">{g[0]}' + (f'<span class="gear-benefit">{g[2]}</span>' if len(g) > 2 else "") + f'</span><span class="gear-type">{g[1]}</span></div>' for g in t["gear"])
 ARROW = '<svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 6H11M6 1L11 6L6 11" stroke="currentColor" stroke-width="1.3"/></svg>'
 def services(l, t):
     """Leistungsliste der Startseite; "link" in content/<lang>.json = Slug einer Leistungsseite oder ein #Anker."""
@@ -275,13 +272,13 @@ def projects_grid(l, t):
 def build_home(l):
     urls = {x: home_url(x) for x in LANGS}
     t = common_ctx(l, urls)
-    t.update(ticker=ticker(t), marquee=marquee(t), gear=gear(t), services=services(l, t), problems_html=problems(l, t), testimonials=testimonials(t), service_links=service_links(l, t), projects_grid=projects_grid(l, t),
+    t.update(ticker=ticker(t), marquee=marquee(t), services=services(l, t), problems_html=problems(l, t), testimonials=testimonials(t), service_links=service_links(l, t), projects_grid=projects_grid(l, t),
              business_ld=business_ld(l, t), process_steps=process_steps(t), proc_steps_html=proc_steps_html(t), look_tabs_html=look_tabs_html(t), faq_items=faq_items(t),
              project_type_radios=radios("projekttyp", t["project_types"], required=True), budget_radios=radios("budget", t["budget_opts"]),
              timeframe_radios=radios("zeitrahmen", t["timeframe_opts"]), industry_radios=radios("branche", t["industry_opts"]), source_opts_html=opts(t["source_opts"]),
              footer_service_links="\n".join(f'      <li><a href="{service_url(l, sv)}">{sv["nav"][l]}</a></li>' for sv in SERVICES),
              year=datetime.date.today().year)
-    keys = ["menu_open", "menu_close", "showreel_title", "showreel_desc", "showreel_client", "showreel_camera", "showreel_year",
+    keys = ["menu_open", "menu_close", "showreel_title", "showreel_desc", "showreel_client", "showreel_year",
             "form_wait", "form_sending", "form_sending_status", "form_sent_btn", "form_ok", "form_fail", "lbl_budget", "lbl_date", "lbl_source", "lbl_phone",
             "lbl_timeframe", "lbl_industry", "lbl_company", "step_of"]
     # Showreel-Pfade laufen durch version_assets (?v=…), damit ein neues Video trotz Jahres-Cache sofort ankommt
@@ -361,7 +358,7 @@ def build_projects():
             else:
                 video = f'<div class="pj-soon"><span>▶</span><p>{t["pj_soon"]}</p></div>'
             rows = []
-            for lab, val in [("pj_category", cat), ("pj_client", p.get("client")), ("pj_year", p.get("year")), ("pj_camera", p.get("camera"))]:
+            for lab, val in [("pj_category", cat), ("pj_client", p.get("client")), ("pj_year", p.get("year"))]:
                 if val: rows.append(f'<div><dt>{t[lab]}</dt><dd>{val}</dd></div>')
             ld = ""
             if vid and not draft:
