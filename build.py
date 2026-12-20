@@ -441,6 +441,7 @@ def build_services():
     <h1 class="h-display pj-title">{s["h1"][l]}</h1>
     <p class="lp-intro">{s["intro"][l]}</p>
     <div class="cta-pair lp-cta-top">{cta_buttons(l, t, s)}<span class="lp-reply">{t["lp_reply"]}</span></div>
+    <p class="s-meta lp-label"><a href="{t["google_url"]}" target="_blank" rel="noopener">{t["rating_label"]} ↗</a></p>
     <div class="lp-cols">
       <div><h2 class="lp-h">{t["lp_includes"]}</h2><ul class="lp-list">{inc}</ul></div>
       <div><h2 class="lp-h">{t["lp_for"]}</h2><ul class="lp-list">{who}</ul></div>
